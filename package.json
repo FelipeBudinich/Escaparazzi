@@ -2,6 +2,7 @@
   "name": "escaparazzi-port-host",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Minimal Express host for the Escaparazzi Impact.js port workspace.",
   "scripts": {
     "start": "node server.js",
